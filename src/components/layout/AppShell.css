@@ -1,0 +1,17 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--bg-app);
+}
+
+.app-main-workspace {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  height: calc(100vh - 52px - 38px - 48px);
+  position: relative;
+  overflow: hidden;
+}

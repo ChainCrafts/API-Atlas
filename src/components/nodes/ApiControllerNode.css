@@ -1,0 +1,71 @@
+.api-controller-node {
+  width: 280px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: 10px;
+  padding: 0.75rem 0.875rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  transition: all var(--transition-fast);
+}
+
+.api-controller-node:hover {
+  border-color: var(--accent-indigo);
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.2);
+}
+
+.controller-node-header {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.controller-icon-wrapper {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background-color: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-indigo);
+  flex-shrink: 0;
+}
+
+.controller-title-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.controller-node-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.controller-node-desc {
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.controller-count-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-indigo);
+  background-color: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  padding: 2px 7px;
+  border-radius: 12px;
+}

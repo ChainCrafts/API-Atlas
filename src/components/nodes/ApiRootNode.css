@@ -1,0 +1,95 @@
+.api-root-node {
+  width: 260px;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(9, 13, 22, 0.95) 100%);
+  border: 1px solid var(--border-accent);
+  border-radius: 12px;
+  padding: 0.875rem 1rem;
+  box-shadow: var(--shadow-lg), 0 0 25px rgba(6, 182, 212, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  user-select: none;
+}
+
+.root-node-header {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.root-icon-wrapper {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(6, 182, 212, 0.15);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.root-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.root-node-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.root-node-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.root-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+}
+
+.root-meta-icon {
+  color: var(--accent-cyan);
+}
+
+.root-base-url {
+  font-family: var(--font-mono);
+  color: var(--accent-cyan);
+  font-size: 0.6875rem;
+  word-break: break-all;
+}
+
+.root-meta-text {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Custom React Flow Handles */
+.custom-handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: var(--accent-cyan) !important;
+  border: 2px solid var(--bg-app) !important;
+  border-radius: 50% !important;
+}
+
+.handle-source {
+  bottom: -5px !important;
+}
+
+.handle-target {
+  top: -5px !important;
+}
